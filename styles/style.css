@@ -55,12 +55,39 @@
   inline-size: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  filter: grayscale(100%) contrast(110%);
   transition: filter 0.3s;
 }
 
+.card:nth-child(1) .card__image {
+  filter: grayscale(100%);
+}
+
+.card:nth-child(2) .card__image {
+  filter: sepia(80%);
+}
+
+.card:nth-child(3) .card__image {
+  filter: saturate(200%);
+}
+
+.card:nth-child(4) .card__image {
+  filter: hue-rotate(90deg);
+}
+
+.card:nth-child(5) .card__image {
+  filter: contrast(160%);
+}
+
+.card:nth-child(6) .card__image {
+  filter: brightness(70%);
+}
+
+.card:nth-child(7) .card__image {
+  filter: invert(80%);
+}
+
 .card:hover .card__image {
-  filter: grayscale(0%) contrast(100%);
+  filter: none;
 }
 
 .card__content {
@@ -96,7 +123,8 @@
 }
 
 .card__like-button,
-.save-button {
+.save-button,
+.modal__close {
   padding: 10px 20px;
   border: 2px solid var(--color-accent);
   border-radius: var(--radius);
@@ -126,4 +154,22 @@
 .save-button:focus-visible {
   outline: 2px solid var(--color-text);
   outline-offset: 2px;
+}
+
+.modal {
+  max-inline-size: min(400px, 90vw);
+  padding: 32px;
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  background-color: var(--color-card);
+  color: var(--color-text);
+  text-align: center;
+}
+
+.modal::backdrop {
+  background-color: rgb(0 0 0 / 70%);
+}
+
+.modal__text {
+  margin-block: 16px 24px;
 }

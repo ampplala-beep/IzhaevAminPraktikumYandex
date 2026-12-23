@@ -68,9 +68,85 @@
             </div>
           </div>
         </article>
+        <article class="card">
+          <img class="card__image" src="./images/card-4.svg" alt="Семантика" />
+          <div class="card__content">
+            <h2 class="card__title">Семантика</h2>
+            <p class="card__text">Правильные теги делают страницу понятной людям и программам.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+                <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21C5 16 2 12.5 2 8.5 2 5.5 4.5 3 7.5 3c1.8 0 3.5 1 4.500 2.5C13 4 14.7 3 16.500 3 19.500 3 22 5.500 22 8.500c0 4-3 7.500-10 12.500z" />
+                </svg>
+              </button>
+              <button class="card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/card-5.svg" alt="Доступность" />
+          <div class="card__content">
+            <h2 class="card__title">Доступность</h2>
+            <p class="card__text">Сайтом должно быть удобно пользоваться каждому.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+                <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21C5 16 2 12.5 2 8.5 2 5.5 4.5 3 7.5 3c1.8 0 3.5 1 4.500 2.5C13 4 14.7 3 16.500 3 19.500 3 22 5.500 22 8.500c0 4-3 7.500-10 12.500z" />
+                </svg>
+              </button>
+              <button class="card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/card-6.svg" alt="Адаптивность" />
+          <div class="card__content">
+            <h2 class="card__title">Адаптивность</h2>
+            <p class="card__text">Страница подстраивается под телефон, планшет и компьютер.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+                <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21C5 16 2 12.5 2 8.5 2 5.5 4.5 3 7.5 3c1.8 0 3.5 1 4.500 2.5C13 4 14.7 3 16.500 3 19.500 3 22 5.500 22 8.500c0 4-3 7.500-10 12.500z" />
+                </svg>
+              </button>
+              <button class="card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/card-7.svg" alt="Декорирование" />
+          <div class="card__content">
+            <h2 class="card__title">Декорирование</h2>
+            <p class="card__text">Фильтры, шрифты и анимации придают странице характер.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+                <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21C5 16 2 12.5 2 8.5 2 5.5 4.5 3 7.5 3c1.8 0 3.5 1 4.500 2.5C13 4 14.7 3 16.500 3 19.500 3 22 5.500 22 8.500c0 4-3 7.500-10 12.500z" />
+                </svg>
+              </button>
+              <button class="card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
       </section>
       <button class="save-button" type="button">Сохранить на память</button>
+      <dialog class="modal" aria-labelledby="modal-title">
+        <h2 class="modal__title" id="modal-title">Спасибо за курс!</h2>
+        <p class="modal__text">Эта страница останется на память о пройденном пути.</p>
+        <form method="dialog">
+          <button class="modal__close" type="submit">Закрыть</button>
+        </form>
+      </dialog>
     </main>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/modal.js"></script>
   </body>
 </html>
