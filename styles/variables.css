@@ -1,1 +1,20 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --color-bg: #101014;
+  --color-card: #1c1c24;
+  --color-text: #f4f4f6;
+  --color-accent: #ff4d6d;
+  --font-main: 'Inter', Arial, sans-serif;
+  --font-title: 'PressStart2P', monospace;
+  --title-size: 40px;
+  --gap: 32px;
+  --page-padding: 40px;
+  --radius: 16px;
+}
+
+@media (width <= 768px) {
+  :root {
+    --title-size: 24px;
+    --gap: 20px;
+    --page-padding: 20px;
+  }
+}

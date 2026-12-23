@@ -1,16 +1,129 @@
-/* Здесь вы напишете основную часть стилей страницы.
-
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
-*/
-
 .page {
   min-inline-size: 320px;
   min-block-size: 100dvb;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  font-variation-settings: 'wght' 400;
+}
+
+.header {
+  padding: var(--page-padding);
+  text-align: center;
+}
+
+.header__title {
+  font-family: var(--font-title);
+  font-size: var(--title-size);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-accent);
+}
+
+@supports (-webkit-text-stroke: 1px black) or (text-stroke: 1px black) {
+  .header__title {
+    color: transparent;
+    -webkit-text-stroke: 1px var(--color-accent);
+    text-stroke: 1px var(--color-accent);
+  }
+}
+
+.header__subtitle {
+  margin-block-start: 16px;
+  font-size: 18px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--gap);
+  max-inline-size: 1200px;
+  margin-inline: auto;
+  padding: var(--page-padding);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background-color: var(--color-card);
+}
+
+.card__image {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(110%);
+  transition: filter 0.3s;
+}
+
+.card:hover .card__image {
+  filter: grayscale(0%) contrast(100%);
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 12px;
+  padding: 20px;
+}
+
+.card__title {
+  font-size: 22px;
+  font-variation-settings: 'wght' 785;
+}
+
+.card__text {
+  line-height: 1.5;
+}
+
+.card__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block-start: auto;
+}
+
+.card__icon-button {
+  display: flex;
+  padding: 4px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.card__like-button,
+.save-button {
+  padding: 10px 20px;
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: none;
+  cursor: pointer;
+}
+
+.card__like-button {
+  min-inline-size: 100px;
+}
+
+.save-button {
+  display: block;
+  margin: 0 auto var(--page-padding);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  font-variation-settings: 'wght' 785;
+}
+
+.card__like-button:hover,
+.save-button:hover {
+  opacity: 0.8;
+}
+
+.card__icon-button:focus-visible,
+.card__like-button:focus-visible,
+.save-button:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
 }

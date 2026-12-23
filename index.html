@@ -11,8 +11,66 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header">
+      <h1 class="header__title">Закрывающий тег</h1>
+      <p class="header__subtitle">Что мы узнали за время курса</p>
+    </header>
+    <main>
+      <section class="cards">
+        <article class="card">
+          <img class="card__image" src="./images/card-1.svg" alt="HTML" />
+          <div class="card__content">
+            <h2 class="card__title">HTML</h2>
+            <p class="card__text">Разметка задаёт структуру страницы и смысл её блоков.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+                <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21C5 16 2 12.5 2 8.5 2 5.5 4.5 3 7.5 3c1.8 0 3.5 1 4.500 2.5C13 4 14.7 3 16.500 3 19.500 3 22 5.500 22 8.500c0 4-3 7.500-10 12.500z" />
+                </svg>
+              </button>
+              <button class="card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/card-2.svg" alt="CSS" />
+          <div class="card__content">
+            <h2 class="card__title">CSS</h2>
+            <p class="card__text">Стили отвечают за цвета, шрифты, сетку и анимации.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+                <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21C5 16 2 12.5 2 8.5 2 5.5 4.5 3 7.5 3c1.8 0 3.5 1 4.500 2.5C13 4 14.7 3 16.500 3 19.500 3 22 5.500 22 8.500c0 4-3 7.500-10 12.500z" />
+                </svg>
+              </button>
+              <button class="card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/card-3.svg" alt="JavaScript" />
+          <div class="card__content">
+            <h2 class="card__title">JavaScript</h2>
+            <p class="card__text">Скрипты оживляют страницу и реагируют на действия.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+                <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21C5 16 2 12.5 2 8.5 2 5.5 4.5 3 7.5 3c1.8 0 3.5 1 4.500 2.5C13 4 14.7 3 16.500 3 19.500 3 22 5.500 22 8.500c0 4-3 7.500-10 12.500z" />
+                </svg>
+              </button>
+              <button class="card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+      <button class="save-button" type="button">Сохранить на память</button>
+    </main>
     <script src="./scripts/like.js"></script>
   </body>
 </html>
